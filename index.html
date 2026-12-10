@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173c36">
+  <meta name="description" content="my TT by Dheenathayalan. Plan lessons, manage teachers and generate a conflict-free weekly schedule.">
+  <title>my TT · Timetable Planner</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173c36'/%3E%3Ctext x='10' y='43' font-family='Arial' font-weight='700' font-size='34' fill='%23d4f4a3'%3ETT%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="workspace.css">
+  <link rel="stylesheet" href="grid.css">
+  <link rel="stylesheet" href="print.css">
+  <link rel="stylesheet" href="theme.css">
+  <style id="tt-print-page-style"></style>
+  <script defer src="core.js"></script>
+  <script defer src="grid.js"></script>
+  <script defer src="workspace.js"></script>
+  <script defer src="print.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div id="app"></div>
+  <dialog id="editor"><div id="dialog-content"></div></dialog>
+  <dialog id="tt-print-preview" aria-labelledby="tt-print-title"></dialog>
+  <div id="tt-print-output"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <input id="import-file" type="file" accept=".dtt,.json,application/json" hidden>
+  <noscript>my TT needs JavaScript enabled to build and manage timetables.</noscript>
+</body>
+</html>

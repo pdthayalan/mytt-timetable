@@ -1,0 +1,171 @@
+@media screen {
+  :root[data-theme="blue"] { --palette: #285b92; }
+  :root[data-theme="teal"] { --palette: #12646b; }
+  :root[data-theme="plum"] { --palette: #69487e; }
+  :root[data-theme="copper"] { --palette: #904b2e; }
+  :root[data-theme="dark"] { --palette: #2c384b; }
+
+  .desktop-chrome .appearance-group { justify-content: center; }
+  .desktop-chrome .appearance-group select {
+    appearance: auto;
+    background-image: none;
+    width: 126px;
+    min-height: 29px;
+    height: 29px;
+    padding: 3px 7px;
+    font-size: .875rem;
+  }
+  .appearance-group .ribbon-label { text-transform: uppercase; }
+
+  .settings-sidebar { display: grid; align-content: start; gap: 22px; min-width: 0; }
+  :root[data-theme]:not(:where([data-theme="blue"])) {
+    --theme-accent: var(--palette);
+    --theme-bar: var(--palette);
+    --theme-ink: #253044;
+    --theme-muted: #536076;
+    --theme-surface: #fff;
+    --theme-page: color-mix(in srgb, var(--palette) 9%, white);
+    --theme-soft: color-mix(in srgb, var(--palette) 6%, white);
+    --theme-selected: color-mix(in srgb, var(--palette) 14%, white);
+    --theme-heading: color-mix(in srgb, var(--palette) 18%, white);
+    --theme-border: color-mix(in srgb, var(--palette) 31%, white);
+    --theme-strong-border: color-mix(in srgb, var(--palette) 52%, white);
+    --theme-error: #9c3037;
+    --theme-on-bar: #fff;
+    --line: var(--theme-border);
+    --muted: var(--theme-muted);
+    background: var(--theme-page);
+    color: var(--theme-ink);
+    accent-color: var(--theme-accent);
+
+    & :is(.desktop-shell, .desktop-chrome, .ttp-display) { background: var(--theme-page); }
+    & :is(.desktop-titlebar, #toast) { background: var(--theme-bar); color: var(--theme-on-bar); }
+    & .desktop-year { color: var(--theme-on-bar); }
+    & .tt-appmark { color: var(--theme-accent); background: var(--theme-surface); border-color: var(--theme-border); }
+    & :is(.desktop-menu, .desktop-status, .board-controls, .tray-filters, .tray-footer, .tray-pagination) {
+      background: var(--theme-soft);
+      border-color: var(--theme-border);
+    }
+    & .ribbon { background: linear-gradient(var(--theme-surface), var(--theme-page)); border-color: var(--theme-border); }
+    & :is(.ribbon-group, .data-table td, .breaks-settings, .period-timing-settings, .lesson-teachers) { border-color: var(--theme-border); }
+    & :is(.desktop-menu button, .ribbon-tool, .ribbon-tool svg, .desktop-menu button svg,
+          .desktop-status > .app-credit, .data-table button, .class-back, .overview-class-filter) { color: var(--theme-accent); }
+    & .ribbon-tool svg { stroke: var(--theme-accent); }
+    & :is(.desktop-menu button.active, .desktop-menu button:hover, .ribbon-tool:hover:enabled) { background: var(--theme-selected); }
+    & .desktop-menu button.active { border-bottom-color: var(--theme-accent); }
+    & :is(.ribbon-label, .desktop-status, .subtitle, .board-subtitle, .board-counts, .mapping-legend,
+          .selection-strip #selection-instruction, .tray-heading p, .tray-empty, .tray-filters > span, .tray-footer,
+          .tray-pagination, .settings-card p, .field-help, .dialog-body > p, .availability th, .dialog-head button,
+          .teacher-choice-short, #lesson-teacher-count, .search svg, .overview-empty) { color: var(--theme-muted); }
+    & :is(.board-heading h1, .board-counts strong, .selection-strip strong, .tray-heading h2, .empty-state, .empty-state h2) {
+      color: var(--theme-ink);
+    }
+    & :is(.board-counts .count-error, .board-counts .count-error strong, .form-error, .conflict-list) { color: var(--theme-error); }
+    & :is(.panel, dialog, #tt-print-preview) { background: var(--theme-surface); border-color: var(--theme-border); color: var(--theme-ink); }
+    & .btn, & .workspace-zoom-controls button, & .data-table .record-order button {
+      background: var(--theme-surface);
+      border-color: var(--theme-border);
+      color: var(--theme-accent);
+    }
+    & .btn.danger { color: var(--theme-error); }
+    & .btn:hover:enabled, & .workspace-zoom-controls button:hover:enabled, & .data-table .record-order button:hover:enabled {
+      background: var(--theme-selected);
+      border-color: var(--theme-strong-border);
+    }
+    & .btn.primary { background: var(--theme-bar); border-color: var(--theme-accent); color: var(--theme-on-bar); }
+    & .btn.primary:hover:enabled { background: var(--theme-bar); filter: brightness(1.15); }
+    & :is(input:not([type="radio"], [type="checkbox"]), select, textarea, .ttp-options input:not([type="checkbox"]), .ttp-options select, .ttp-options textarea) {
+      background-color: var(--theme-surface);
+      border-color: var(--theme-border);
+      color: var(--theme-ink);
+    }
+    & :is(input, textarea)::placeholder { color: var(--theme-muted); opacity: 1; }
+    & select { appearance: auto; background-image: none; }
+    & :is(button, input, select, textarea):focus-visible { outline-color: var(--theme-accent); }
+    & :is(.desktop-shell .tabs, .dialog-head, .break-editor, .selection-strip, .tray-cards, .teacher-choices label, .queue-item,
+          .ttp-toolbar, .ttp-options, .ttp-options details, .tray-count) { border-color: var(--theme-border); }
+    & :is(.selection-strip, .tray-cards, .break-editor, .ttp-toolbar, .dialog-head) { background: var(--theme-soft); }
+    & :is(.selection-strip.has-selection, .tray-cards:has(.tray-card[aria-pressed="true"]), .tray-heading,
+          .desktop-shell .tabs, .desktop-shell .pill, .desktop-shell .avatar, .desktop-shell .data-table th) {
+      background: var(--theme-selected);
+      border-color: var(--theme-border);
+      color: var(--theme-ink);
+    }
+    & .selection-strip.has-selection { border-left-color: var(--theme-accent); }
+    & .desktop-shell .tabs button { color: var(--theme-muted); }
+    & :is(.desktop-shell .tabs button.selected, .tray-count) { background: var(--theme-surface); color: var(--theme-accent); }
+    & :is(.teacher-choices label:hover, .teacher-choices label:has(input:checked), .data-table button:hover,
+          .overview-class-filter:hover, .overview-class-filter[aria-pressed="true"], .manual-grid .batch-slot-button:hover) {
+      background: var(--theme-selected);
+      border-color: var(--theme-strong-border);
+    }
+    & .teacher-choices label:focus-within { outline-color: var(--theme-accent); }
+    & .ttp-options .ttp-check input[type="checkbox"] { accent-color: var(--theme-accent); }
+
+    & .manual-grid th { background: var(--theme-selected); color: var(--theme-ink); border-color: var(--theme-border); }
+    & .manual-grid tbody th { background: var(--theme-soft); }
+    & .manual-grid th span { color: var(--theme-muted); }
+    & .manual-grid th.day-group { background: var(--theme-heading); }
+    & .manual-grid .day-start { border-left-color: var(--theme-strong-border); }
+    & .manual-grid td { background: var(--theme-surface); border-color: var(--theme-border); }
+    & .manual-grid tr:nth-child(even) td { background: var(--theme-soft); }
+    & .manual-grid td.slot-batch { background: var(--theme-surface) !important; }
+    & .manual-grid tr:nth-child(even) td.slot-batch { background: var(--theme-soft) !important; }
+    & .manual-grid .break-column { background: var(--theme-page) !important; color: var(--theme-muted); border-color: var(--theme-border); }
+    & .desktop-shell .empty-slot { color: var(--theme-muted); }
+    & .desktop-shell .empty-slot:hover { background: var(--theme-selected); color: var(--theme-accent); }
+    & :is(.manual-grid .batch-slot-button, .blocked-period) { background: var(--theme-soft); color: var(--theme-muted); border-color: var(--theme-border); }
+  }
+
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --theme-accent: #accaff;
+    --theme-ink: #e7edf6;
+    --theme-muted: #aabbd1;
+    --theme-page: #151c27;
+    --theme-surface: #1b2532;
+    --theme-soft: #222d3c;
+    --theme-selected: #303f55;
+    --theme-heading: #2a394e;
+    --theme-border: #47596f;
+    --theme-strong-border: #748aaa;
+    --theme-error: #ffafae;
+    --free-bg: #243e32;
+    --free-border: #72aa81;
+    --free-ink: #c1efcb;
+    --busy-bg: #502f36;
+    --busy-border: #cd858b;
+    --busy-ink: #ffd1d4;
+    --current-bg: #28456a;
+    --current-border: #78a9e2;
+    --current-ink: #d6e7ff;
+
+    & .desktop-shell .lesson-card {
+      background: color-mix(in srgb, var(--card-bg) 27%, #151c27);
+      border-color: var(--theme-strong-border);
+      box-shadow: none;
+    }
+    & .desktop-shell .lesson-card :is(strong, small, .card-code, .card-topline > svg) { color: #f3f7ff; }
+    & .desktop-shell .lesson-card.card-selected { outline-color: #ffd274; }
+    & :is(.card-session, .tray-card .card-batch-label) { color: var(--theme-ink); background: var(--theme-page); }
+    & .manual-grid td.slot-other-class { background: var(--theme-soft) !important; box-shadow: inset 0 0 0 1px var(--theme-border); }
+    & .slot-other-class .placement-target { color: var(--theme-muted); }
+    & .slot-other-class .placement-target > span { background: var(--theme-page); border-color: var(--theme-border); }
+
+    & .manual-grid td.slot-free:not(.slot-batch) { background: var(--free-bg) !important; box-shadow: inset 0 0 0 2px var(--free-border); }
+    & .manual-grid td.slot-busy:not(.slot-batch) { background: var(--busy-bg) !important; box-shadow: inset 0 0 0 2px var(--busy-border); }
+    & .manual-grid td.slot-current:not(.slot-batch) { background: var(--current-bg) !important; box-shadow: inset 0 0 0 2px var(--current-border); }
+    & .manual-grid .slot-free.slot-batch { --lane-bg: var(--free-bg); --lane-border: var(--free-border); }
+    & .manual-grid .slot-busy.slot-batch { --lane-bg: var(--busy-bg); --lane-border: var(--busy-border); }
+    & .manual-grid .slot-current.slot-batch { --lane-bg: var(--current-bg); --lane-border: var(--current-border); }
+    & :is(.slot-free .placement-target, dialog .availability button) { color: var(--free-ink); }
+    & :is(.slot-busy .placement-target, dialog .availability button.blocked) { color: var(--busy-ink); }
+    & .slot-current .placement-target { color: var(--current-ink); }
+    & :is(.slot-free .placement-target > span, .green-key, dialog .availability button) { background: var(--free-bg); border-color: var(--free-border) !important; }
+    & :is(.slot-busy .placement-target > span, .red-key, dialog .availability button.blocked) { background: var(--busy-bg); border-color: var(--busy-border) !important; }
+    & :is(.slot-current .placement-target > span, .blue-key) { background: var(--current-bg); border-color: var(--current-border) !important; }
+
+    & .notice { background: #3c3122; border-color: #8b7243; color: #f3d69e; }
+    & .ttp-paper { color-scheme: light; }
+  }
+}

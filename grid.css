@@ -1,0 +1,135 @@
+.breaks-settings{margin-top:24px;padding-top:20px;border-top:1px solid #cfdae7}.breaks-heading{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:14px}.breaks-heading>div{min-width:0}.breaks-heading h3{font-size:1rem}.breaks-heading p{font-size:.8rem!important;line-height:1.5!important}.breaks-heading button{flex-shrink:0}.break-editor{display:grid;grid-template-columns:minmax(130px,1fr) 105px 90px 34px;gap:10px;align-items:end;border:1px solid #d4dfeb;border-radius:4px;background:#f5f8fc;padding:12px;margin-top:10px}.break-editor label{font-size:.8rem}.break-editor input{min-width:0;padding:8px}.break-editor .remove-break{min-width:32px;padding:6px;min-height:36px;font-size:1.2rem}.break-editor .field{gap:6px}
+.all-classes-grid{table-layout:fixed}.all-classes-grid thead tr th:first-child{width:auto}.all-classes-grid .overview-class-heading{width:120px!important;min-width:120px;vertical-align:middle;text-align:left;left:0;z-index:8}.all-classes-grid th.day-group{height:28px;padding:5px;font-size:.875rem;background:#d5dfed;border-left:2px solid #7f94b0;border-bottom:1px solid #9faec2}.all-classes-grid .period-group-head th{height:24px;padding:3px 1px;font-size:.8rem}.all-classes-grid .period-group-head .break-column>span{writing-mode:vertical-rl;max-height:45px;overflow:hidden;white-space:nowrap;margin:auto;font-size:.65rem}.all-classes-grid .break-column{width:24px!important;padding:2px}.all-classes-grid .day-start{border-left:2px solid #8296b2}.all-classes-grid td{height:52px;padding:1px}.all-classes-grid .overview-class-label{padding:6px 8px;font-size:.875rem;overflow-wrap:anywhere}.desktop-shell .all-classes-grid .lesson-card{min-height:44px;padding:3px 2px;border-radius:0;border:0;box-shadow:none}.desktop-shell .all-classes-grid .lesson-card strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.15;font-size:.875rem}.desktop-shell .all-classes-grid .lesson-card .card-code{font-size:.8rem;line-height:1.15;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.desktop-shell .all-classes-grid .lesson-card small{display:none}.all-classes-grid .card-topline{gap:2px}.all-classes-grid .card-topline svg{width:10px;height:10px}.desktop-shell .all-classes-grid .empty-slot{height:44px;min-height:44px;font-size:1rem}.all-classes-grid .blocked-period{min-height:44px;font-size:.7rem;overflow-wrap:anywhere}.all-classes-grid .placement-target{padding:1px}.all-classes-grid .placement-target>span{padding:1px 3px;font-size:.75rem}.all-classes-grid td.break-column span{font-size:.65rem;letter-spacing:1px}.manual-grid td.slot-other-class{background:#e4e9f0!important;box-shadow:inset 0 0 0 1px #c2cbd8}.slot-other-class .lesson-card{opacity:.4}.slot-other-class .placement-target{color:#7b8ba0;cursor:not-allowed}.slot-other-class .placement-target>span{background:#edf0f5;border-color:#bdc8d8}.overview-empty{padding:28px!important;text-align:center;color:#6c7f96}
+@media screen{.schedule-scroll:has(.all-classes-grid){max-height:65vh}.all-classes-grid .day-group-head th{position:sticky;top:0;z-index:7}.all-classes-grid .period-group-head th{position:sticky;top:28px;z-index:6}.all-classes-grid .day-group-head .overview-class-heading{z-index:9}}
+@media(max-width:650px){.break-editor{grid-template-columns:minmax(110px,1fr) 80px 75px 30px;gap:7px;padding:9px}.breaks-heading{align-items:flex-start;flex-wrap:wrap}.break-editor input{padding:6px}.break-editor label{font-size:.75rem}}
+@media(max-width:400px){.break-editor{grid-template-columns:1fr 1fr 32px}.break-editor .field:first-child{grid-column:1/-1}}
+@media print{.all-classes-grid col{width:auto!important}.all-classes-grid col:first-child{width:80px!important}.all-classes-grid .overview-class-heading{width:80px!important;min-width:0}.all-classes-grid th,.all-classes-grid .overview-class-label{font-size:7pt}.desktop-shell .all-classes-grid .lesson-card{min-height:28px;padding:2px}.desktop-shell .all-classes-grid .lesson-card strong,.desktop-shell .all-classes-grid .lesson-card .card-code{font-size:7pt}.all-classes-grid td{height:34px}.all-classes-grid .period-group-head th{height:18px;font-size:7pt}.all-classes-grid .day-group-head th,.all-classes-grid .period-group-head th{position:static}.schedule-scroll:has(.all-classes-grid){max-height:none;overflow:visible}}
+.manual-grid td { height: max(86px, var(--batch-row-height, 0px)); }
+.manual-grid.all-classes-grid td { height: max(52px, var(--batch-row-height, 0px)); }
+.manual-grid .scheduled-card {
+  position: absolute;
+  z-index: 2;
+  left: 1px;
+  top: calc(var(--card-top) + 1px);
+  width: calc(var(--card-periods) * (100% + 1px) - 2px);
+  height: calc(var(--card-height) - 2px);
+}
+.desktop-shell .manual-grid .scheduled-card .lesson-card {
+  margin: 0;
+  min-height: 0;
+  height: 100%;
+  overflow: hidden;
+}
+.desktop-shell .manual-grid .batch-card .lesson-card { padding: 2px 5px; }
+.desktop-shell .manual-grid .batch-card .lesson-card strong { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.desktop-shell .manual-grid .batch-card .lesson-card .card-code { margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.desktop-shell .manual-grid .batch-card .lesson-card small { display: none; }
+.manual-grid .batch-card .card-topline { min-height: 0; }
+.manual-grid .batch-slot-button {
+  position: absolute;
+  top: calc(var(--card-top) + 1px);
+  height: calc(var(--card-height) - 2px);
+  min-height: 0;
+  inset-inline: 1px;
+  padding: 0;
+  color: #315d88;
+  font-weight: 600;
+  background: #eef5fc;
+  border: 1px dashed #a4b9d0;
+}
+.manual-grid .batch-slot-button:hover { background: #dceaf8; }
+.manual-grid td.slot-batch {
+  background: #fff !important;
+  box-shadow: none;
+}
+.manual-grid tr:nth-child(even) td.slot-batch { background: #f8faff !important; }
+.manual-grid .slot-batch .lesson-card { opacity: 1; }
+.manual-grid .slot-batch .placement-target {
+  top: var(--placement-top);
+  bottom: auto;
+  height: var(--placement-height);
+  min-height: 0;
+  border: 1px solid var(--lane-border);
+  background: var(--lane-bg);
+}
+.manual-grid .slot-free.slot-batch { --lane-bg: #d8f1d6d9; --lane-border: #78b379; }
+.manual-grid .slot-busy.slot-batch { --lane-bg: #f5d5d5d9; --lane-border: #c88787; }
+.manual-grid .slot-current.slot-batch { --lane-bg: #d8e9ff70; --lane-border: #5087c6; }
+.tray-card .card-batch-label { background: #f6f8fc; color: #24394e; padding: 1px 4px; border-radius: 3px; font-size: .75rem; overflow-wrap: anywhere; }
+.period-timing-settings { margin-top: 22px; padding-top: 18px; border-top: 1px solid #cfdae7; }
+.period-timing-settings .form-grid { margin-top: 12px; }
+.period-timing-settings fieldset { border: 0; margin: 0; padding: 0; min-inline-size: 0; }
+.period-timing-table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: .875rem; }
+.period-timing-table th,.period-timing-table td { padding: 5px 6px; text-align: left; }
+.period-timing-table th:first-child { white-space: nowrap; }
+.period-timing-table input { min-width: 0; padding: 5px; }
+.all-classes-grid .overview-period-times { font-size: .625rem; line-height: 1.1; white-space: nowrap; margin-top: 2px; }
+.desktop-shell .tray-zoom { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.desktop-shell .tray-zoom .tray-card { width: min(100%, calc(145px + (var(--lesson-periods) - 1) * 66px)); }
+.tray-zoom .tray-empty { width: 100%; }
+.lesson-teachers { min-width: 0; padding: 10px 12px; margin: 0; border: 1px solid #d4dfeb; }
+.lesson-form .form-grid { row-gap: 12px; }
+.lesson-form .form-actions { margin-top: 16px; }
+.lesson-teachers legend { padding: 0 4px; font-size: .875rem; font-weight: 600; }
+.teacher-search { display: flex; align-items: center; gap: 10px; }
+.teacher-search input { min-width: 0; min-height: 34px; padding: 5px 8px; }
+#lesson-teacher-count { flex-shrink: 0; color: #455f76; font-size: .75rem; white-space: nowrap; }
+.teacher-choices {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 4px 6px;
+  max-height: 180px;
+  scrollbar-gutter: stable;
+  overflow: auto;
+  padding: 1px 3px 2px 1px;
+}
+.teacher-choices label {
+  display: grid;
+  grid-template-columns: 16px minmax(0,1fr);
+  align-items: start;
+  gap: 8px;
+  padding: 6px 8px;
+  border: 1px solid #d7e0ea;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.teacher-choices label[hidden] { display: none; }
+.teacher-choices label:hover { background: #f0f6fc; }
+.teacher-choices label:has(input:checked) { border-color: #8eafce; background: #e7f1fd; }
+.teacher-choices label:focus-within { outline: 2px solid #537caa; outline-offset: -2px; }
+.teacher-choices input { width: 16px; height: 16px; margin: 2px 0 0; min-height: 0; }
+.teacher-choice-name { overflow-wrap: anywhere; }
+.teacher-choice-short { display: block; font-size: .72rem; color: #536a81; }
+@media (max-width: 620px) {
+  .teacher-choices { grid-template-columns: minmax(0,1fr); }
+}
+.class-batch-fields .choice-line { margin-top: 0; }
+#batch-count-settings { margin-inline-start: 28px; }
+#f-batchCount { max-width: 160px; }
+#batch-preview { display: block; margin-top: 5px; }
+.desktop-shell .data-table .class-link { font-size: inherit; font-weight: 600; text-align: left; }
+.class-back { min-height: 32px; margin-bottom: 4px; padding: 3px 0; color: #2b5e99; font-size: .875rem; }
+.class-back:hover { text-decoration: underline; }
+.desktop-shell .all-classes-grid .lesson-card .subject-short-name { white-space: normal; overflow-wrap: anywhere; font-size: .8rem; }
+@media print {
+  .manual-grid .batch-slot-button { display: none; }
+  .manual-grid td { height: max(70px, var(--batch-row-height, 0px)); }
+  .manual-grid.all-classes-grid td { height: max(34px, var(--batch-row-height, 0px)); }
+  .manual-grid .scheduled-card { z-index: auto; }
+}
+
+.all-classes-grid .overview-class-filter {
+  width: 100%;
+  padding: 3px 4px;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  font: inherit;
+  color: #285b92;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.all-classes-grid .overview-class-filter:hover,
+.all-classes-grid .overview-class-filter[aria-pressed="true"] {
+  border-color: #9ab4d0;
+  background: #e1ecfa;
+}
