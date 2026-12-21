@@ -1,0 +1,221 @@
+{
+  "format": "TT",
+  "version": 1,
+  "demo": true,
+  "school": {
+    "name": "SSM Institute of Engineering and Technology, DIndigul.",
+    "year": "2026–2027",
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "periods": 7,
+    "start": "08:30",
+    "minutes": 45,
+    "breakAfter": 3,
+    "breakMinutes": 20
+  },
+  "teachers": [
+    {
+      "id": "teacher-1",
+      "name": "Faculty 1",
+      "shortName": "F1",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-2",
+      "name": "Faculty 2",
+      "shortName": "F2",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-3",
+      "name": "Faculty 3",
+      "shortName": "F3",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-4",
+      "name": "Faculty 4",
+      "shortName": "F4",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-5",
+      "name": "Faculty 5",
+      "shortName": "F5",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-6",
+      "name": "Faculty 6",
+      "shortName": "F6",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-7",
+      "name": "Faculty 7",
+      "shortName": "F7",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-8",
+      "name": "Faculty 8",
+      "shortName": "F8",
+      "unavailable": []
+    },
+    {
+      "id": "teacher-9",
+      "name": "Faculty 9",
+      "shortName": "F9",
+      "unavailable": []
+    }
+  ],
+  "classes": [],
+  "subjects": [
+    {
+      "id": "subject-1",
+      "name": "Engineering Mechanics",
+      "shortName": "26ME201_EM",
+      "color": "#dcecfb"
+    },
+    {
+      "id": "subject-2",
+      "name": "Engineering Materials and Metallurgy",
+      "shortName": "26ME202_EMM",
+      "color": "#fbe6d4"
+    },
+    {
+      "id": "subject-3",
+      "name": "Computer Aided Drawing Laboratory",
+      "shortName": "26ME211_CAD",
+      "color": "#e4def8"
+    },
+    {
+      "id": "subject-4",
+      "name": "Engineering Materials and Metallurgy",
+      "shortName": "25ME401_EMM",
+      "color": "#d8eee3"
+    },
+    {
+      "id": "subject-5",
+      "name": "Strength of Materials",
+      "shortName": "25ME402_SoM",
+      "color": "#fae0e8"
+    },
+    {
+      "id": "subject-6",
+      "name": "Thermal Engineering",
+      "shortName": "25ME403_TE",
+      "color": "#f5edc8"
+    },
+    {
+      "id": "subject-7",
+      "name": "Manufacturing Technology - II",
+      "shortName": "25ME404_MTII",
+      "color": "#d8edf0"
+    },
+    {
+      "id": "subject-8",
+      "name": "Kinematics of Machinery",
+      "shortName": "25ME405_KoM",
+      "color": "#e7eaf0"
+    },
+    {
+      "id": "subject-9",
+      "name": "Environmental Sciences & Sustainability",
+      "shortName": "25GE401_ESS",
+      "color": "#dcecfb"
+    },
+    {
+      "id": "subject-10",
+      "name": "Thermal Engineering Laboratory",
+      "shortName": "25ME411_TE_LAB",
+      "color": "#fbe6d4"
+    },
+    {
+      "id": "subject-11",
+      "name": "Manufacturing Technology -II Laboratory",
+      "shortName": "25ME412_MT-II_LAB",
+      "color": "#e4def8"
+    },
+    {
+      "id": "subject-12",
+      "name": "Heat and Mass Transfer",
+      "shortName": "ME3691_HMT",
+      "color": "#d8eee3"
+    },
+    {
+      "id": "subject-13",
+      "name": "Design of Transmission System (PE-IV)",
+      "shortName": "CME389_DTS",
+      "color": "#fae0e8"
+    },
+    {
+      "id": "subject-14",
+      "name": "Automobile Engineering (PE-V)",
+      "shortName": "CME380_AE",
+      "color": "#f5edc8"
+    },
+    {
+      "id": "subject-15",
+      "name": "Power Plant Engineering (PE-VI)",
+      "shortName": "CME384_PPE",
+      "color": "#d8edf0"
+    },
+    {
+      "id": "subject-16",
+      "name": "Lean Manufacturing (PE-VII)",
+      "shortName": "CME347_LE",
+      "color": "#e7eaf0"
+    },
+    {
+      "id": "subject-17",
+      "name": "IoT Concepts and Applications (Open Elective – I*)",
+      "shortName": "OCS352_IoTCA",
+      "color": "#dcecfb"
+    },
+    {
+      "id": "subject-18",
+      "name": "Industrial Safety (Mandatory Course-II)",
+      "shortName": "MX3089_IS",
+      "color": "#fbe6d4"
+    },
+    {
+      "id": "subject-19",
+      "name": "CAD/CAM Laboratory",
+      "shortName": "ME3681_CC_LAB",
+      "color": "#e4def8"
+    },
+    {
+      "id": "subject-20",
+      "name": "Heat Transfer Laboratory",
+      "shortName": "ME3682_HT_LAB",
+      "color": "#d8eee3"
+    },
+    {
+      "id": "subject-21",
+      "name": "Project Work / Internship",
+      "shortName": "ME3811_PROJ",
+      "color": "#fae0e8"
+    },
+    {
+      "id": "subject-22",
+      "name": "Mackerspace Laboratory",
+      "shortName": "MS_LAB",
+      "color": "#f5edc8"
+    },
+    {
+      "id": "subject-23",
+      "name": "Engineering Drawing Using AutoCAD",
+      "shortName": "ENG_VIZU_LAB",
+      "color": "#d8edf0"
+    }
+  ],
+  "rooms": [],
+  "lessons": [],
+  "placements": []
+}
