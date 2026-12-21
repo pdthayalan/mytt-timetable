@@ -1,6 +1,6 @@
 # my TT — Timetable Planner
 
-my TT is an independent browser timetable application. Developed by **Dheenathayalan**. It does not modify, embed, or rename aSc Timetables.
+my TT is an independent browser timetable application. Developed by **Dheenathayalan**.
 
 ## Open TT
 
@@ -40,12 +40,12 @@ Double-click `TT.html` or `dist/index.html`. No installation, account, or server
 
 ## Scope
 
-This is a working first version, not feature parity with aSc Timetables. The randomized constraint scheduler has a time budget and can return a partial timetable even if a full solution exists. Unscheduled sessions remain visible. It does not implement student-level elective groups, rotating weeks, substitution management, cloud synchronization, or direct aSc `.roz` import. A blank room means no fixed-room constraint; it does not assign an available room automatically. Browser data is local to a browser profile and origin; download backups before moving devices or clearing browser data. Download/import a backup to transfer data between local and hosted TT.
+This is a working first version. The randomized constraint scheduler has a time budget and can return a partial timetable even if a full solution exists. Unscheduled sessions remain visible. It does not implement student-level elective groups, rotating weeks, substitution management, or cloud synchronization. A blank room means no fixed-room constraint; it does not assign an available room automatically. Browser data is local to a browser profile and origin; download backups before moving devices or clearing browser data. Download/import a backup to transfer data between local and hosted TT.
 
 ## Development and verification
 
 No dependencies or build step. `dist` is the deployable application. Run `node --test tests/core.test.cjs tests/manual.test.cjs tests/print.test.cjs` for scheduler, clash checking, project validation, lock preservation, multiple-break timing and settings, CSV, selected-card mapping, manual placement, drag/drop event handling, undo/redo, zoom, and the class overview. The UI interaction tests execute the application's event handlers with a simulated document. The class overview and Add break control have also been checked in Chrome; native browser drag/drop was not exercised in that check. Run `node server.cjs` for a localhost-only static preview.
 
-The compact ribbon/grid/card-tray arrangement follows the general desktop scheduling pattern shown in [aSc's official help](https://help.edupage.org/?lang_id=1&p=u1%2Fu3%2Fu65%2Ft528). TT uses its own code, icons, styling, and project data.
+TT uses its own code, icons, styling, and project data.
 
 The Sites identity is retained in `.openai/hosting.json`. Source upload and private publication are pending user approval; no application source has been uploaded.
